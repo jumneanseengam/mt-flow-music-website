@@ -18,7 +18,7 @@ const songs = [
     releaseDate: "TBA",
     cover: "image/ฮู้ว่าเจ้าเป็นไฟ.jpg",
     description: "เพลงอีสานร่วมสมัยในโทนอารมณ์เข้ม พร้อมเมโลดี้ที่เล่าเรื่องรักแบบเจ็บลึก",
-    watchUrl: "https://youtube.com/playlist?list=PLJD7bzkhI_M2HjDax76qpnJCTLdh1TOFe&si=3VSgRku3wPgb_A_h",
+    watchUrl: "https://youtu.be/itf8Azp0WRY",
     listenUrl: "https://open.spotify.com/artist/6JcuWZTuOO0fBNYAPj6J9q?si=OeD4dAECQ2ymZykGeUrYhg",
     lyricsUrl: "#",
     backupUrl: "https://www.youtube.com/channel/UCk0w6eNupJINGWGdKvA3vAw",
